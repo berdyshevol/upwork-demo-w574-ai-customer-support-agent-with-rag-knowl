@@ -1,0 +1,11 @@
+{
+  "total": 8,
+  "passing": 8,
+  "spec_files": [
+    "tests/admin.spec.ts",
+    "tests/fallback.spec.ts",
+    "tests/grounded.spec.ts",
+    "tests/offtopic.spec.ts",
+    "tests/responsive.spec.ts"
+  ]
+}
