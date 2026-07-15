@@ -1,5 +1,10 @@
 # Support Copilot — RAG Support Agent Demo
 
+## Live demo
+
+https://upwork-demo-w574-ai-customer-suppor.vercel.app
+
+
 A retrieval-augmented customer-support chatbot. It answers questions grounded in a
 seeded company knowledge base, cites the source document, refuses off-topic questions
 instead of hallucinating, and ships a lightweight admin view of documents and session
